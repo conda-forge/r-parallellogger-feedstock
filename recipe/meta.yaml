@@ -3,7 +3,7 @@
 
 package:
   name: r-parallellogger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fa96b9cb568c5cda21fa4dd283f555cd7e98bb1eebd01c58ba1412740062a46c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
